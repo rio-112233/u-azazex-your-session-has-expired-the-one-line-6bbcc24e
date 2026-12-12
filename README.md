@@ -5,9 +5,9 @@ A one-line entry for the make.fun bounty of the same name. The program in
 "your session has expired" notice, rewritten so the real casualty is the
 perfect sentence you were just about to send.
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![GitHub repository](https://img.shields.io/badge/GitHub-repository-black)](https://github.com/rio-112233/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](https://github.com/rio-112233/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/blob/main/LICENSE)
+[![make.fun · u-azazex-your-session-has-expired-the-one-line-6bbcc24e](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/rio-112233/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/rio-112233/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
 ## Run
 
